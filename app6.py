@@ -19,7 +19,7 @@ st.set_page_config(
 # ──────────────────────────────────────────────────────────────────────────────
 #  CONSTANTS
 # ──────────────────────────────────────────────────────────────────────────────
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://hostelsos.onrender.com"
 
 VALID_STATUSES = ["Submitted", "In Progress", "Resolved"]
 
